@@ -1,6 +1,11 @@
-https://github.com/tetherball88/Lover-s-Ledger/releases/tag/v1.2.0
+https://github.com/tetherball88/Lover-s-Ledger/releases/tag/v1.2.1
 
 Requires SKSE, SKSE Menu Framework and OStim. Optional: SexLab AE or SexLab P+, SkyrimNet 0.25.0+.
+
+## v1.2.1
+
+### Runtime & compatibility
+- Rebuilt `LoversLedger.dll` against MIT-licensed `FatelessAI/CommonLibVR` with Address Library v5 support (Skyrim SE `1.5.97`, AE `1.6.x` / `1.7.x`, and VR).
 
 ## v1.2.0
 
